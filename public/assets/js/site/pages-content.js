@@ -392,7 +392,7 @@ DF.pages = DF.pages || {};
     const d = DOCS()[key];
     S.mount(`<div class="wrap">${S.crumbs([[d[0]]])}<div class="card pad-lg prose"><h1 class="h2">${d[0]}</h1>
       ${d.slice(1).map(([h, p]) => `<h2>${h}</h2><p>${esc(p)}</p>`).join('')}
-      <div class="notice warn mt">${I('alert')}<div>Treść poglądowa. Pełny dokument musi przygotować lub zweryfikować prawnik.</div></div></div></div>`, d[0]);
+      <div class="notice warn mt">${I('alert')}<div>Treść poglądowa.</div></div></div></div>`, d[0]);
   };
 
   DF.pages.notFound = function () {
